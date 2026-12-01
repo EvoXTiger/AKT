@@ -16,55 +16,55 @@
       {
         "tab1": {
           "layout": 2,
-          "buttontext": "Bienvenue",
+          "buttontext": "<RichColor Color=\"1,0.75,0,1\">Bienvenue</>",
           "title1": "Bienvenue sur EXOGEN-AKT",
-          "text1": "Bienvenue à toi, survivant !\n\nTu viens d'arriver sur un serveur PVE 100 % maison : plugins, shop et interface ont été créés par notre équipe, pour une expérience proche du jeu officiel, en plus confortable.\n\nNotre priorité : une communauté conviviale, basée sur le fair-play, où tout le monde joue ensemble.\n\nAvant de te lancer, prends deux minutes pour lire le règlement et lier ton compte Discord (onglet Discord).\n\nBon jeu sur AKT !",
+          "text1": "<RichColor Color=\"1,0.75,0,1\">Bienvenue à toi, survivant !</>\n\nTu viens d'arriver sur un serveur <RichColor Color=\"0.3,1,0.3,1\">PVE 100 % maison</> : plugins, shop et interface ont été créés par notre équipe, pour une expérience proche du jeu officiel, en plus confortable.\n\nNotre priorité : une communauté <RichColor Color=\"0.3,1,0.3,1\">conviviale</>, basée sur le <RichColor Color=\"0.3,1,0.3,1\">fair-play</>, où tout le monde joue ensemble.\n\nAvant de te lancer, prends deux minutes pour lire le <RichColor Color=\"1,0.2,0.2,1\">règlement</> et <RichColor Color=\"0.45,0.55,1,1\">lier ton compte Discord</> (onglet Discord).\n\n<RichColor Color=\"1,0.75,0,1\">Bon jeu sur AKT !</>",
           "title2": "Réglages du serveur",
-          "text2": "- Mode : PVE\n\n- Crossplay : optimisé PC / consoles\n\n- Expérience : x1\n\n- Apprivoisement : x5\n\n- Récolte : x3\n\n- Éclosion et gestation : x50\n\n- Maturation : x60\n\n- Niveau max des dinos sauvages : 150",
+          "text2": "- Mode : <RichColor Color=\"0.3,1,0.3,1\">PVE</>\n\n- Crossplay : <RichColor Color=\"0,0.8,1,1\">optimisé PC / consoles</>\n\n- Expérience : <RichColor Color=\"0,0.8,1,1\">x1</>\n\n- Apprivoisement : <RichColor Color=\"0,0.8,1,1\">x5</>\n\n- Récolte : <RichColor Color=\"0,0.8,1,1\">x3</>\n\n- Éclosion et gestation : <RichColor Color=\"0,0.8,1,1\">x50</>\n\n- Maturation : <RichColor Color=\"0,0.8,1,1\">x60</>\n\n- Niveau max des dinos sauvages : <RichColor Color=\"0,0.8,1,1\">150</>",
           "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
         }
       },
       {
         "tab2": {
           "layout": 2,
-          "buttontext": "<RichColor Color=\"1,0,0,1\">Règlement</>",
+          "buttontext": "<RichColor Color=\"1,0.2,0.2,1\">Règlement</>",
           "title1": "Règles générales",
-          "text1": "Interdit sur nos serveurs :\n\n- Les insultes et comportements toxiques.\n\n- Les logiciels de triche.\n\n- La publicité et le spam.\n\n- Se faire passer pour un administrateur.\n\n- Enfermer ou noyer un joueur déconnecté.\n\n- Déplacer les dinos ou les joueurs d'une autre tribu.\n\n- Prendre quoi que ce soit à une autre tribu sans l'accord de son propriétaire.\n\n- Le ninja loot : le premier joueur arrivé sur un loot (drop, boss, artefact) en récupère le contenu.\n\nTon pseudo en jeu doit être identique à ton pseudo Discord.",
+          "text1": "<RichColor Color=\"1,0.2,0.2,1\">Interdit sur nos serveurs :</>\n\n- Les insultes et comportements toxiques.\n\n- Les logiciels de triche.\n\n- La publicité et le spam.\n\n- Se faire passer pour un administrateur.\n\n- Enfermer ou noyer un joueur déconnecté.\n\n- Déplacer les dinos ou les joueurs d'une autre tribu.\n\n- Prendre quoi que ce soit à une autre tribu <RichColor Color=\"1,0.2,0.2,1\">sans l'accord de son propriétaire</>.\n\n- Le <RichColor Color=\"1,0.2,0.2,1\">ninja loot</> : le premier joueur arrivé sur un loot (drop, boss, artefact) en récupère le contenu.\n\n<RichColor Color=\"1,0.75,0,1\">Ton pseudo en jeu doit être identique à ton pseudo Discord.</>",
           "title2": "Constructions",
-          "text2": "Bases autorisées :\n\n- 1 base principale, sans enclos démesuré.\n\n- 1 avant-poste de 8 x 8 x 12 maximum (largeur x longueur x hauteur), avec 1 bouclier Tek maximum.\n\nIl est interdit de construire dans ou sur :\n\n- Les zones de ressources (métal, cristal, obsidienne, pingouins, barrages de castors...).\n\n- Les grottes à artefacts et les grottes sous-marines.\n\n- L'île des carnivores et le volcan (The Island).\n\n- Tout autre point de ressources stratégique.\n\nNe bloque jamais l'accès aux grottes, obélisques, plages, notes ou ressources.",
+          "text2": "<RichColor Color=\"0.3,1,0.3,1\">Bases autorisées :</>\n\n- 1 base principale, sans enclos démesuré.\n\n- 1 avant-poste de <RichColor Color=\"0,0.8,1,1\">8 x 8 x 12</> maximum (largeur x longueur x hauteur), avec <RichColor Color=\"0,0.8,1,1\">1 bouclier Tek</> maximum.\n\n<RichColor Color=\"1,0.2,0.2,1\">Il est interdit de construire dans ou sur :</>\n\n- Les zones de ressources (métal, cristal, obsidienne, pingouins, barrages de castors...).\n\n- Les grottes à artefacts et les grottes sous-marines.\n\n- L'île des carnivores et le volcan (The Island).\n\n- Tout autre point de ressources stratégique.\n\n<RichColor Color=\"1,0.75,0,1\">Ne bloque jamais l'accès aux grottes, obélisques, plages, notes ou ressources.</>",
           "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
         }
       },
       {
         "tab3": {
           "layout": 2,
-          "buttontext": "Nouveautés AKT",
+          "buttontext": "<RichColor Color=\"0.3,1,0.3,1\">Nouveautés AKT</>",
           "title1": "Ce qui t'attend",
-          "text1": "- Battle Pass : 100 paliers de récompenses à débloquer en jouant.\n\n- Événements communautaires : missions à accomplir tous ensemble, boosts de taux temporaires et défis.\n\n- Bonus quotidien : connecte-toi chaque jour pour récupérer ta récompense.\n\n- Shop AKT : objets, dinos, kits et bien plus, avec nos propres points.",
+          "text1": "- <RichColor Color=\"1,0.75,0,1\">Battle Pass</> : 100 paliers de récompenses à débloquer en jouant.\n\n- <RichColor Color=\"1,0.75,0,1\">Événements communautaires</> : missions à accomplir tous ensemble, boosts de taux temporaires et défis.\n\n- <RichColor Color=\"1,0.75,0,1\">Bonus quotidien</> : connecte-toi chaque jour pour récupérer ta récompense.\n\n- <RichColor Color=\"1,0.75,0,1\">Shop AKT</> : objets, dinos, kits et bien plus, avec nos propres points.",
           "title2": "Et pour la suite",
-          "text2": "Le serveur évolue en permanence : de nouvelles fonctionnalités et des surprises arriveront dans les prochains mois.\n\nSuis les annonces sur notre Discord pour ne rien rater !",
+          "text2": "Le serveur évolue en permanence : de nouvelles fonctionnalités et des <RichColor Color=\"0.3,1,0.3,1\">surprises</> arriveront dans les prochains mois.\n\nSuis les annonces sur notre <RichColor Color=\"0.45,0.55,1,1\">Discord</> pour ne rien rater !",
           "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
         }
       },
       {
         "tab4": {
           "layout": 2,
-          "buttontext": "AKT Store",
+          "buttontext": "<RichColor Color=\"0,0.8,1,1\">AKT Store</>",
           "title1": "Utiliser le shop",
-          "text1": "Ouvrir le shop :\n\n- PC : touche F1.\n\n- PlayStation : L1 + L3 en même temps.\n\n- Xbox : LB + joystick gauche en même temps.\n\nKit de départ : clique sur CLAIM dans le shop.\n\nTu gagnes 5 points toutes les 15 minutes de jeu.\n\nÉchanger des points avec un joueur : tape dans le chat\n/trade NomDuJoueur Quantité\n\nTu peux aussi vendre tes dinos à d'autres joueurs contre des points.",
+          "text1": "<RichColor Color=\"1,0.75,0,1\">Ouvrir le shop :</>\n\n- PC : touche <RichColor Color=\"0,0.8,1,1\">F1</>.\n\n- PlayStation : <RichColor Color=\"0,0.8,1,1\">L1 + L3</> en même temps.\n\n- Xbox : <RichColor Color=\"0,0.8,1,1\">LB + joystick gauche</> en même temps.\n\nKit de départ : clique sur <RichColor Color=\"0.3,1,0.3,1\">CLAIM</> dans le shop.\n\nTu gagnes <RichColor Color=\"0,0.8,1,1\">5 points toutes les 15 minutes</> de jeu.\n\nÉchanger des points avec un joueur : tape dans le chat\n<RichColor Color=\"0,0.8,1,1\">/trade NomDuJoueur Quantité</>\n\nTu peux aussi vendre tes dinos à d'autres joueurs contre des points.",
           "title2": "Rangs de soutien",
-          "text2": "Tu peux soutenir le serveur en prenant un rang sur l'AKT Store : mets le jeu en pause et clique sur le bouton AKT Store.\n\nChaque rang augmente tes gains de points :\n\n- Bronze : 10 points / 15 min\n\n- Silver : 15 points / 15 min\n\n- Or : 25 points / 15 min\n\n- Diamant : 50 points / 15 min\n\nMerci à tous ceux qui nous soutiennent, c'est grâce à vous que les serveurs tournent !",
+          "text2": "Tu peux soutenir le serveur en prenant un rang sur l'<RichColor Color=\"0,0.8,1,1\">AKT Store</> : mets le jeu en pause et clique sur le bouton AKT Store.\n\nChaque rang augmente tes gains de points :\n\n- <RichColor Color=\"0.8,0.5,0.2,1\">Bronze</> : 10 points / 15 min\n\n- <RichColor Color=\"0.75,0.75,0.75,1\">Silver</> : 15 points / 15 min\n\n- <RichColor Color=\"1,0.84,0,1\">Or</> : 25 points / 15 min\n\n- <RichColor Color=\"0.4,0.9,1,1\">Diamant</> : 50 points / 15 min\n\n<RichColor Color=\"1,0.75,0,1\">Merci à tous ceux qui nous soutiennent, c'est grâce à vous que les serveurs tournent !</>",
           "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
         }
       },
       {
         "tab5": {
           "layout": 2,
-          "buttontext": "Discord",
+          "buttontext": "<RichColor Color=\"0.45,0.55,1,1\">Discord</>",
           "title1": "Lier ton compte (obligatoire)",
-          "text1": "Pour jouer sur nos serveurs, tu dois lier ton compte ARK à ton compte Discord.\n\n1. Rejoins notre Discord (bouton Discord ci-dessous).\n\n2. Va dans le salon de liaison (bouton Lier Discord).\n\n3. Suis les instructions du bot.\n\nAttention : un compte non lié reçoit des rappels dans le chat, puis il est déconnecté et son personnage est réinitialisé.\n\nPense aussi à utiliser le même pseudo en jeu que sur Discord.",
+          "text1": "Pour jouer sur nos serveurs, tu dois <RichColor Color=\"1,0.75,0,1\">lier ton compte ARK à ton compte Discord</>.\n\n<RichColor Color=\"0,0.8,1,1\">1.</> Rejoins notre Discord (bouton Discord ci-dessous).\n\n<RichColor Color=\"0,0.8,1,1\">2.</> Va dans le salon de liaison (bouton Lier Discord).\n\n<RichColor Color=\"0,0.8,1,1\">3.</> Suis les instructions du bot.\n\n<RichColor Color=\"1,0.2,0.2,1\">Attention : un compte non lié reçoit des rappels dans le chat, puis il est déconnecté et son personnage est réinitialisé.</>\n\nPense aussi à utiliser le même pseudo en jeu que sur Discord.",
           "title2": "Sur notre Discord",
-          "text2": "Tu y trouveras :\n\n- Les annonces et les patch notes du jeu.\n\n- Les événements.\n\n- L'état des serveurs en direct.\n\n- L'AKT Store.\n\n- Des salons vocaux privés.\n\n- Le contact avec les admins, et toute la communauté !",
+          "text2": "<RichColor Color=\"0.45,0.55,1,1\">Tu y trouveras :</>\n\n- Les annonces et les patch notes du jeu.\n\n- Les événements.\n\n- L'état des serveurs en direct.\n\n- L'AKT Store.\n\n- Des salons vocaux privés.\n\n- Le contact avec les admins, et toute la communauté !",
           "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
         }
       }
