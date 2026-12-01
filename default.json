@@ -15,30 +15,56 @@
     "tabs": [
       {
         "tab1": {
-          "layout": 1,
+          "layout": 2,
           "buttontext": "Bienvenue",
-          "title1": "Bienvenue sur nos serveurs (EXOGEN-AKT)",
-          "text1": "Bienvenue a toi survivant.\n\nVoici comment le serveur et régler chez nous :\n\n-Expérience: X1\n\n-Taming: X5\n\n-Gestation & incubation: X50\n\n-Maturation: X60\n\n-Récolte des ressources: X3\n\n-Niveau maximum des dinos sauvages: Level 150\n\n-Serveur PVE\n\n-Serveur Optimisé Crossplay\n\n-AKT Store",
+          "title1": "Bienvenue sur EXOGEN-AKT",
+          "text1": "Bienvenue à toi, survivant !\n\nTu viens d'arriver sur un serveur PVE 100 % maison : plugins, shop et interface ont été créés par notre équipe, pour une expérience proche du jeu officiel, en plus confortable.\n\nNotre priorité : une communauté conviviale, basée sur le fair-play, où tout le monde joue ensemble.\n\nAvant de te lancer, prends deux minutes pour lire le règlement et lier ton compte Discord (onglet Discord).\n\nBon jeu sur AKT !",
+          "title2": "Réglages du serveur",
+          "text2": "- Mode : PVE\n\n- Crossplay : optimisé PC / consoles\n\n- Expérience : x1\n\n- Apprivoisement : x5\n\n- Récolte : x3\n\n- Éclosion et gestation : x50\n\n- Maturation : x60\n\n- Niveau max des dinos sauvages : 150",
           "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
         }
       },
       {
         "tab2": {
           "layout": 2,
-          "buttontext": "<RichColor Color=\"1,0,0,1\">Réglement!!!</>",
-          "title1": "Réglement!!!",
-          "text1": "REGLE GENERAL\n\n-CE QUI EST INTERDIT:\n\n-Les propos et comportements injurieux\n\n-Les logiciels tiers pour tricher\n\n-La publicité ou le spam\n\n-IL EST AUSSI INTERDIT DE:\n\n-Se faire passer pour un administrateur.\n\n-Enfermer ou noyer les joueurs déconnectés.\n\n-Déplacer les dinos et/ou joueurs d’autres tribus.\n\n-Ninja Loot, le premier joueur présent sur un loot en récupère le contenu (s’applique également sur les boss et artefacts).\n\n-IL EST FORMELLEMENT INTERDIT de récupérer quoi que ce soit d’une tribu ne vous appartenant pas sans l’accord du propriétaire !\n\n-Nous sommes une communauté PVE basée sur le FairPlay et la convivialité .\n\n-STRUCTURE ET RESSOURCE\n\n-1 Base principale :\n\n-Veillez à ne pas construire d’enclos démesuré.\n\n-Vous avez droit à un avant poste de la taille 8/ 8/ 12 (l Lh) avec 1 Shield tek maximum .\n\n-Interdiction de bloquer l’accès aux grottes, obélisques, plages, notes et ressources.\n\n-EMPLACEMENT INTERDIT\n\n-Il est interdit de construire dans et/ou sur :\n\n-Les spawns de ressources (métal, cristal, obsidienne, pingouins, nids à castor, …\n\n-Les grottes à artefacts et sous-marines.\n\n-L’île des carnivores et le Volcan(The Island).Ou tout autre point de spawn de ressource stratégique.\n\n-Votre nom de joueur doit étre le même que sur discord.",
-          "title2": "Discord",
-          "text2": "Vous y êtes la bienvenue dessus.\n\n-Sur notre discord voici se que vous y trouverais:\n\n-AKT Store.\n\n-Les événements\n\n-Vous pourrais y trouver des canaux vocaux privée.\n\n-L'état des serveurs.\n\n-Les annonces et patch du jeux.\n\n-Contacter les ADMIN et bien sur notre communauté",
+          "buttontext": "<RichColor Color=\"1,0,0,1\">Règlement</>",
+          "title1": "Règles générales",
+          "text1": "Interdit sur nos serveurs :\n\n- Les insultes et comportements toxiques.\n\n- Les logiciels de triche.\n\n- La publicité et le spam.\n\n- Se faire passer pour un administrateur.\n\n- Enfermer ou noyer un joueur déconnecté.\n\n- Déplacer les dinos ou les joueurs d'une autre tribu.\n\n- Prendre quoi que ce soit à une autre tribu sans l'accord de son propriétaire.\n\n- Le ninja loot : le premier joueur arrivé sur un loot (drop, boss, artefact) en récupère le contenu.\n\nTon pseudo en jeu doit être identique à ton pseudo Discord.",
+          "title2": "Constructions",
+          "text2": "Bases autorisées :\n\n- 1 base principale, sans enclos démesuré.\n\n- 1 avant-poste de 8 x 8 x 12 maximum (largeur x longueur x hauteur), avec 1 bouclier Tek maximum.\n\nIl est interdit de construire dans ou sur :\n\n- Les zones de ressources (métal, cristal, obsidienne, pingouins, barrages de castors...).\n\n- Les grottes à artefacts et les grottes sous-marines.\n\n- L'île des carnivores et le volcan (The Island).\n\n- Tout autre point de ressources stratégique.\n\nNe bloque jamais l'accès aux grottes, obélisques, plages, notes ou ressources.",
           "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
         }
       },
       {
         "tab3": {
-          "layout": 1,
+          "layout": 2,
+          "buttontext": "Nouveautés AKT",
+          "title1": "Ce qui t'attend",
+          "text1": "- Battle Pass : 100 paliers de récompenses à débloquer en jouant.\n\n- Événements communautaires : missions à accomplir tous ensemble, boosts de taux temporaires et défis.\n\n- Bonus quotidien : connecte-toi chaque jour pour récupérer ta récompense.\n\n- Shop AKT : objets, dinos, kits et bien plus, avec nos propres points.",
+          "title2": "Et pour la suite",
+          "text2": "Le serveur évolue en permanence : de nouvelles fonctionnalités et des surprises arriveront dans les prochains mois.\n\nSuis les annonces sur notre Discord pour ne rien rater !",
+          "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
+        }
+      },
+      {
+        "tab4": {
+          "layout": 2,
           "buttontext": "AKT Store",
-          "title1": "AKT Store",
-          "text1": "-COMMENT UTILISER AKT STORE.\n\n-Pour les joueurs PC appuyer sur la touche F1.\n\n-Pour recuperer Starter Kit, il vous suffit de cliquer sur CLAIM.\n\n-Ouvrir le shop sur Console:Il vous suffi d'appuyer simultanément sur les touche L1 + L3 sur Playstation et LB + joystick gauche sur XBOX.\n\n-Il vous seras attribué 5 points toute les 15 min.\n\n-Si vous le souhaitez, vous pouvez utiliser le shop pour echanger vos dinosaures contre des points auprès d'autres joueurs.\n\n-Pour échanger des points avec un autre joueur, tapez dans le tchat :/trade 'NomDuJoueur' <Quantités de points> .\n\n-Vous pouvez nous soutenir en acquérant différents rangs sur l'AKT Store.\n Il vous suffit de mettre le jeu en pause et de cliquer sur le bouton AKT Store.\n\n Voici les rangs disponibles, qui vous permettront de gagner plus de points :\n\n-Bronze= 10 points toutes les 15 min.\n\n-Silver= 15 points toutes les 15 min.\n\n-Or= 25 points toutes les 15 min.\n\n-Diamant= 50 points toutes les 15 min. ",
+          "title1": "Utiliser le shop",
+          "text1": "Ouvrir le shop :\n\n- PC : touche F1.\n\n- PlayStation : L1 + L3 en même temps.\n\n- Xbox : LB + joystick gauche en même temps.\n\nKit de départ : clique sur CLAIM dans le shop.\n\nTu gagnes 5 points toutes les 15 minutes de jeu.\n\nÉchanger des points avec un joueur : tape dans le chat\n/trade NomDuJoueur Quantité\n\nTu peux aussi vendre tes dinos à d'autres joueurs contre des points.",
+          "title2": "Rangs de soutien",
+          "text2": "Tu peux soutenir le serveur en prenant un rang sur l'AKT Store : mets le jeu en pause et clique sur le bouton AKT Store.\n\nChaque rang augmente tes gains de points :\n\n- Bronze : 10 points / 15 min\n\n- Silver : 15 points / 15 min\n\n- Or : 25 points / 15 min\n\n- Diamant : 50 points / 15 min\n\nMerci à tous ceux qui nous soutiennent, c'est grâce à vous que les serveurs tournent !",
+          "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
+        }
+      },
+      {
+        "tab5": {
+          "layout": 2,
+          "buttontext": "Discord",
+          "title1": "Lier ton compte (obligatoire)",
+          "text1": "Pour jouer sur nos serveurs, tu dois lier ton compte ARK à ton compte Discord.\n\n1. Rejoins notre Discord (bouton Discord ci-dessous).\n\n2. Va dans le salon de liaison (bouton Lier Discord).\n\n3. Suis les instructions du bot.\n\nAttention : un compte non lié reçoit des rappels dans le chat, puis il est déconnecté et son personnage est réinitialisé.\n\nPense aussi à utiliser le même pseudo en jeu que sur Discord.",
+          "title2": "Sur notre Discord",
+          "text2": "Tu y trouveras :\n\n- Les annonces et les patch notes du jeu.\n\n- Les événements.\n\n- L'état des serveurs en direct.\n\n- L'AKT Store.\n\n- Des salons vocaux privés.\n\n- Le contact avec les admins, et toute la communauté !",
           "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
         }
       }
@@ -52,23 +78,22 @@
       },
       {
         "link2": {
-          "text": "Facebook",
-          "url": "https://m.facebook.com/groups/3568518280087250/?ref=share"
+          "text": "Lier Discord",
+          "url": "https://discord.com/channels/1177563319280873542/1460384514818965636"
         }
       },
       {
         "link3": {
-          "text": "Vote Serveur",
+          "text": "Voter pour nous",
           "url": "https://top-serveurs.net/arksa/vote/fr-exogen-akt-serveur-pve"
         }
       },
       {
         "link4": {
-          "text": "Lier Discord",
-          "url": "https://discord.com/channels/1177563319280873542/1460384514818965636"
+          "text": "Facebook",
+          "url": "https://m.facebook.com/groups/3568518280087250/?ref=share"
         }
       }
     ]
   }
 }
-
