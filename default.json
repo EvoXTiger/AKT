@@ -5,7 +5,7 @@
       "HideIcon": false,
       "HideIconAfter": 60,
       "IconURL": "https://raw.githubusercontent.com/EvoXTiger/AKT/refs/heads/main/icone.png",
-      "DisableIconText": false,
+      "DisableIconText": true,
       "IconPosition": 2,
       "IconTextColor": 2,
       "OpenOnStart": true,
@@ -20,7 +20,7 @@
           "title1": "Votre prochaine aventure commence sur AKT !",
           "text1": "Envie de vivre une nouvelle aventure sur ARK: Survival Ascended ? Bienvenue sur <RichColor Color=\"1,0.75,0,1\">AKT</>, un cluster pensé pour les survivants qui souhaitent profiter pleinement du jeu, que ce soit en solo, entre amis ou au sein d'une tribu.\n\nExplorez des cartes aux environnements variés, partez à la découverte de créatures impressionnantes, construisez des bases à votre image et développez votre propre élevage. Que vous soyez un explorateur débutant ou un survivant expérimenté, chacun peut avancer à son rythme et se fixer ses propres objectifs.\n\nSur AKT, nous cherchons à proposer une expérience à la fois agréable, équilibrée et enrichissante. Profitez de <RichColor Color=\"0.3,1,0.3,1\">paramètres adaptés</>, d'un <RichColor Color=\"0.3,1,0.3,1\">élevage facilité</>, d'une <RichColor Color=\"0.3,1,0.3,1\">boutique à points</> et de <RichColor Color=\"0.3,1,0.3,1\">systèmes développés spécialement pour nos serveurs</>, afin de vous concentrer sur l'essentiel : l'exploration, la progression et le plaisir de jouer.\n\nMais AKT, c'est aussi une <RichColor Color=\"1,0.75,0,1\">communauté francophone</> où l'entraide, le partage et la bonne ambiance occupent une place importante. Trouvez des compagnons d'aventure, échangez vos connaissances et relevez ensemble les nombreux défis que réserve l'univers d'ARK.\n\n<RichColor Color=\"1,0.75,0,1\">Votre histoire ne demande qu'à commencer. Rejoignez AKT, installez votre première base et écrivez votre propre légende !</>",
           "title2": "Réglages du serveur",
-          "text2": "- Mode : <RichColor Color=\"0.3,1,0.3,1\">PVE</>\n\n- Crossplay : <RichColor Color=\"0,0.8,1,1\">optimisé PC / consoles</>\n\n- Expérience : <RichColor Color=\"0,0.8,1,1\">x1</>\n\n- Apprivoisement : <RichColor Color=\"0,0.8,1,1\">x4</>\n\n- Récolte : <RichColor Color=\"0,0.8,1,1\">x2</>\n\n- Éclosion : <RichColor Color=\"0,0.8,1,1\">x40</>\n\n- Maturation : <RichColor Color=\"0,0.8,1,1\">x40</>\n\n- Niveau max des dinos sauvages : <RichColor Color=\"0,0.8,1,1\">150</>",
+          "text2": "- Mode : <RichColor Color=\"0.3,1,0.3,1\">PVE</>\n\n- Crossplay : <RichColor Color=\"0,0.8,1,1\">optimisé PC / consoles</>\n\n- Expérience : <RichColor Color=\"0,0.8,1,1\">x1</>\n\n- Apprivoisement : <RichColor Color=\"0,0.8,1,1\">x4</>\n\n- Récolte : <RichColor Color=\"0,0.8,1,1\">x2</>\n\n- Taille des piles d'objets : <RichColor Color=\"0,0.8,1,1\">x5</>\n\n- Éclosion : <RichColor Color=\"0,0.8,1,1\">x40</>\n\n- Maturation : <RichColor Color=\"0,0.8,1,1\">x40</>\n\n- Imprint : <RichColor Color=\"0,0.8,1,1\">1 seul = 100 %</>\n\n- Niveau max des dinos sauvages : <RichColor Color=\"0,0.8,1,1\">150</>\n\n- Niveau max des dinos apprivoisés : <RichColor Color=\"0,0.8,1,1\">224</>\n\n- Poids gagné par niveau : <RichColor Color=\"0,0.8,1,1\">x2 (joueurs et dinos)</>\n\n- Dinos sortis par tribu : <RichColor Color=\"0,0.8,1,1\">500 max</>\n\n- Joueurs par tribu : <RichColor Color=\"0,0.8,1,1\">10 max</>\n\n- Réinitialisation des engrammes : <RichColor Color=\"0,0.8,1,1\">illimitée</>",
           "imageurl": "https://i.imgur.com/Gq4Gdrx.png"
         }
       },
