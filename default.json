@@ -3,8 +3,8 @@
     "settings": {
       "OpenButton": 2,
       "HideIcon": true,
-      "HideIconAfter": 10,
-      "IconURL": "https://raw.githubusercontent.com/EvoXTiger/AKT/refs/heads/main/icone.png",
+      "HideIconAfter": 30,
+      "IconURL": "https://raw.githubusercontent.com/EvoXTiger/AKT/refs/heads/main/logo_f3.png",
       "DisableIconText": true,
       "IconPosition": 2,
       "IconTextColor": 2,
