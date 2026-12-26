@@ -15,17 +15,26 @@
     "tabs": [
       {
         "tab1": {
-          "layout": 2,
+          "layout": 1,
           "buttontext": "<RichColor Color=\"1,0.9,0,1\">Bienvenue</>",
-          "title1": "Votre aventure commence sur AKT !",
-          "text1": "Envie de vivre une nouvelle aventure sur <RichColor Color=\"1,0.9,0,1\">ARK: Survival Ascended</> ? Bienvenue sur <RichColor Color=\"1,0.9,0,1\">AKT</>, un cluster pensé pour les survivants qui souhaitent profiter pleinement du jeu, que ce soit en solo, entre amis ou au sein d'une tribu.\n\nExplorez des cartes aux environnements variés, partez à la découverte de créatures impressionnantes, construisez des bases à votre image et développez votre propre élevage. Que vous soyez un explorateur débutant ou un survivant expérimenté, chacun peut avancer à son rythme et se fixer ses propres objectifs.\n\nSur AKT, nous cherchons à proposer une expérience à la fois agréable, équilibrée et enrichissante. Profitez de <RichColor Color=\"0.35,1,0,1\">paramètres adaptés</>, d'un <RichColor Color=\"0.35,1,0,1\">élevage facilité</>, d'une <RichColor Color=\"0.35,1,0,1\">boutique à points</> et de <RichColor Color=\"0.35,1,0,1\">systèmes développés spécialement pour nos serveurs</>, afin de vous concentrer sur l'essentiel : l'exploration, la progression et le plaisir de jouer.\n\nMais AKT, c'est aussi une <RichColor Color=\"1,0.9,0,1\">communauté francophone</> où l'entraide, le partage et la bonne ambiance occupent une place importante. Trouvez des compagnons d'aventure, échangez vos connaissances et relevez ensemble les nombreux défis que réserve l'univers d'ARK.\n\n<RichColor Color=\"1,0.9,0,1\">Votre histoire ne demande qu'à commencer. Rejoignez AKT, installez votre première base et écrivez votre propre légende !</>",
-          "title2": "Réglages du serveur",
-          "text2": "- Mode : <RichColor Color=\"0.35,1,0,1\">PVE</>\n\n- Crossplay : <RichColor Color=\"0.35,1,0,1\">optimisé PC / consoles</>\n\n- Expérience : <RichColor Color=\"0.35,1,0,1\">x1</>\n\n- Apprivoisement : <RichColor Color=\"0.35,1,0,1\">x4</>\n\n- Récolte : <RichColor Color=\"0.35,1,0,1\">x2</>\n\n- Taille des piles d'objets : <RichColor Color=\"0.35,1,0,1\">x5</>\n\n- Éclosion : <RichColor Color=\"0.35,1,0,1\">x40</>\n\n- Maturation : <RichColor Color=\"0.35,1,0,1\">x40</>\n\n- Imprint : <RichColor Color=\"0.35,1,0,1\">1 seul = 100 %</>\n\n- Niveau max des dinos sauvages : <RichColor Color=\"1,0.9,0,1\">150</>\n\n- Niveau max des dinos apprivoisés : <RichColor Color=\"1,0.9,0,1\">224</>\n\n- Poids gagné par niveau : <RichColor Color=\"0.35,1,0,1\">x2 (joueurs et dinos)</>\n\n- Dinos sortis par tribu : <RichColor Color=\"1,0.9,0,1\">500 max</>\n\n- Joueurs par tribu : <RichColor Color=\"1,0.9,0,1\">10 max</>\n\n- Réinitialisation des engrammes : <RichColor Color=\"0.35,1,0,1\">illimitée</>",
+          "title1": "Votre prochaine aventure commence sur AKT !",
+          "text1": "                                                     Envie de vivre une nouvelle aventure sur <RichColor Color=\"1,0.9,0,1\">ARK: Survival Ascended</> ? Bienvenue\n                                                              sur <RichColor Color=\"1,0.9,0,1\">AKT</>, un cluster pensé pour les survivants qui souhaitent profiter\n                                                          pleinement du jeu, que ce soit en solo, entre amis ou au sein d'une tribu.\n\n                                                         Explorez des cartes aux environnements variés, partez à la découverte de\n                                                   créatures impressionnantes, construisez des bases à votre image et développez\n                                                     votre propre élevage. Que vous soyez un explorateur débutant ou un survivant\n                                                  expérimenté, chacun peut avancer à son rythme et se fixer ses propres objectifs.\n\n                                                Sur AKT, nous cherchons à proposer une expérience à la fois agréable, équilibrée et\n                                                enrichissante. Profitez de <RichColor Color=\"0.35,1,0,1\">paramètres adaptés</>, d'un <RichColor Color=\"0.35,1,0,1\">élevage facilité</>, d'une <RichColor Color=\"0.35,1,0,1\">boutique</>\n                                                      <RichColor Color=\"0.35,1,0,1\">à points</> et de <RichColor Color=\"0.35,1,0,1\">systèmes développés spécialement pour nos serveurs</>, afin de\n                                                   vous concentrer sur l'essentiel : l'exploration, la progression et le plaisir de jouer.\n\n                                            Mais AKT, c'est aussi une <RichColor Color=\"1,0.9,0,1\">communauté francophone</> où l'entraide, le partage et la bonne\n                                          ambiance occupent une place importante. Trouvez des compagnons d'aventure, échangez\n                                            vos connaissances et relevez ensemble les nombreux défis que réserve l'univers d'ARK.\n\n                                                                     <RichColor Color=\"1,0.9,0,1\">Votre histoire ne demande qu'à commencer. Rejoignez AKT,</>\n                                                                   <RichColor Color=\"1,0.9,0,1\">installez votre première base et écrivez votre propre légende !</>",
           "imageurl": ""
         }
       },
       {
         "tab2": {
+          "layout": 2,
+          "buttontext": "<RichColor Color=\"0.35,1,0,1\">Réglages</>",
+          "title1": "Réglages du serveur",
+          "text1": "- Mode : <RichColor Color=\"0.35,1,0,1\">PVE</>\n\n- Crossplay : <RichColor Color=\"0.35,1,0,1\">optimisé PC / consoles</>\n\n- Expérience : <RichColor Color=\"0.35,1,0,1\">x1</>\n\n- Apprivoisement : <RichColor Color=\"0.35,1,0,1\">x4</>\n\n- Récolte : <RichColor Color=\"0.35,1,0,1\">x2</>\n\n- Taille des piles d'objets : <RichColor Color=\"0.35,1,0,1\">x5</>\n\n- Réinitialisation des engrammes : <RichColor Color=\"0.35,1,0,1\">illimitée</>",
+          "title2": "Dinos et tribus",
+          "text2": "- Éclosion : <RichColor Color=\"0.35,1,0,1\">x40</>\n\n- Maturation : <RichColor Color=\"0.35,1,0,1\">x40</>\n\n- Imprint : <RichColor Color=\"0.35,1,0,1\">1 seul = 100 %</>\n\n- Niveau max des dinos sauvages : <RichColor Color=\"1,0.9,0,1\">150</>\n\n- Niveau max des dinos apprivoisés : <RichColor Color=\"1,0.9,0,1\">224</>\n\n- Poids gagné par niveau : <RichColor Color=\"0.35,1,0,1\">x2 (joueurs et dinos)</>\n\n- Dinos sortis par tribu : <RichColor Color=\"1,0.9,0,1\">500 max</>\n\n- Joueurs par tribu : <RichColor Color=\"1,0.9,0,1\">10 max</>",
+          "imageurl": ""
+        }
+      },
+      {
+        "tab3": {
           "layout": 1,
           "buttontext": "<RichColor Color=\"1,0.015,0.015,1\">Règlement</>",
           "title1": "Règlement du serveur",
@@ -34,7 +43,7 @@
         }
       },
       {
-        "tab3": {
+        "tab4": {
           "layout": 2,
           "buttontext": "<RichColor Color=\"0.35,1,0,1\">Nouveautés AKT</>",
           "title1": "Ce qui t'attend",
@@ -45,18 +54,18 @@
         }
       },
       {
-        "tab4": {
+        "tab5": {
           "layout": 2,
-          "buttontext": "<RichColor Color=\"1,0.9,0,1\">AKT Store</>",
+          "buttontext": "<RichColor Color=\"1,0.9,0,1\">AKT Shop</>",
           "title1": "Utiliser le shop",
           "text1": "<RichColor Color=\"1,0.9,0,1\">Ouvrir le shop :</>\n\nOuvre le <RichColor Color=\"0.35,1,0,1\">menu radial</> et sélectionne <RichColor Color=\"0.35,1,0,1\">Shop</>.\n\nKit de départ : clique sur <RichColor Color=\"0.35,1,0,1\">CLAIM</> dans le shop.\n\nTu gagnes <RichColor Color=\"0.35,1,0,1\">60 points toutes les 15 minutes</> de jeu.\n\nÉchanger des points avec un joueur : <RichColor Color=\"0.35,1,0,1\">directement dans le shop</>, partie Échange.\n\nTu peux aussi <RichColor Color=\"0.35,1,0,1\">vendre tes dinos</> à d'autres joueurs contre des points.",
           "title2": "Rangs de soutien",
-          "text2": "Tu peux soutenir le serveur en prenant un rang sur l'<RichColor Color=\"0.35,1,0,1\">AKT Store</> : mets le jeu en pause et clique sur le bouton AKT Store.\n\nChaque rang <RichColor Color=\"0.35,1,0,1\">augmente tes gains de points</> :\n\n- <RichColor Color=\"0.631,0.254,0.068,1\">Bronze</> : <RichColor Color=\"0.35,1,0,1\">70 points / 15 min</>\n\n- <RichColor Color=\"0.584,0.651,0.723,1\">Silver</> : <RichColor Color=\"0.35,1,0,1\">80 points / 15 min</>\n\n- <RichColor Color=\"0.888,0.468,0.032,1\">Or</> : <RichColor Color=\"0.35,1,0,1\">100 points / 15 min</>\n\n- <RichColor Color=\"0.114,0.768,1.000,1\">Diamant</> : <RichColor Color=\"0.35,1,0,1\">130 points / 15 min</>\n\n<RichColor Color=\"1,0.9,0,1\">Merci à tous ceux qui nous soutiennent, c'est grâce à vous que les serveurs tournent !</>",
+          "text2": "Tu peux soutenir le serveur en prenant un rang sur l'<RichColor Color=\"0.35,1,0,1\">AKT Shop</> : mets le jeu en pause et clique sur le bouton AKT Shop.\n\nChaque rang <RichColor Color=\"0.35,1,0,1\">augmente tes gains de points</> :\n\n- <RichColor Color=\"0.631,0.254,0.068,1\">Bronze</> : <RichColor Color=\"0.35,1,0,1\">70 points / 15 min</>\n\n- <RichColor Color=\"0.584,0.651,0.723,1\">Silver</> : <RichColor Color=\"0.35,1,0,1\">80 points / 15 min</>\n\n- <RichColor Color=\"0.888,0.468,0.032,1\">Or</> : <RichColor Color=\"0.35,1,0,1\">100 points / 15 min</>\n\n- <RichColor Color=\"0.114,0.768,1.000,1\">Diamant</> : <RichColor Color=\"0.35,1,0,1\">130 points / 15 min</>\n\n<RichColor Color=\"1,0.9,0,1\">Merci à tous ceux qui nous soutiennent, c'est grâce à vous que les serveurs tournent !</>",
           "imageurl": ""
         }
       },
       {
-        "tab5": {
+        "tab6": {
           "layout": 2,
           "buttontext": "<RichColor Color=\"0.35,1,0,1\">Discord</>",
           "title1": "Lier ton compte (obligatoire)",
