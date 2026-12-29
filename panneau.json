@@ -1,0 +1,72 @@
+{
+  "settings": {
+    "ShowIcon": true,
+    "HideIcon": true,
+    "HideIconAfter": 15,
+    "IconText": "Infos dans <jaune>AKT Menu</>",
+    "OpenOnStart": true,
+    "OpenOnStartOnlyNewPlayers": true
+  },
+  "footer": "LB / RB : changer de page",
+  "tabs": {
+    "tab1": {
+      "buttontext": "Présentation",
+      "title1": "Votre aventure commence ici",
+      "text1": "<o>Des mondes sauvages, une communauté passionnée. Survivez, construisez, explorez, évoluez… ensemble.</>\n\nAKT est un cluster pensé pour les survivants qui souhaitent profiter pleinement du jeu, en solo, entre amis ou en tribu. Une communauté <b>francophone</> où l'entraide, le partage et la bonne ambiance occupent une place importante.\n\n<b>Une communauté soudée</>\nDes joueurs passionnés, de l'entraide et une ambiance respectueuse.\n<b>Des événements uniques</>\nWeek-ends boostés, loterie et animations régulières.\n<b>Un élevage boosté</>\nÉclosion et croissance x40, un seul imprint pour 100 %.\n<b>Des systèmes maison</>\nCross-chat, shop à points, bonus de connexion et plein de nouveautés.",
+      "title2": "Réglages",
+      "text2": "Récolte <o>x2</>          XP <o>x1</>\nApprivoisement <o>x4</>\nÉclosion <o>x40</>       Croissance <o>x40</>\nTaille des piles <o>x5</>",
+      "title3": "Map en rotation",
+      "text3": "Une map événement change <o>tous les 15 jours</> : The Center, Ragnarok ou Valguero.\n\nRedémarrage chaque nuit, annoncé en jeu <o>30 minutes</> avant."
+    },
+    "tab2": {
+      "buttontext": "Règlement",
+      "title1": "Règlement",
+      "text1": "<o>1</>  <g>Respect</>\nReste correct, dans le chat comme dans tes noms.\n<o>2</>  <g>Constructions</>\nUne base principale par map, sans spam de structures.\n<o>3</>  <g>Dinos</>\n<o>500</> sortis au maximum par tribu, hors cryopods.\n<o>4</>  <g>Ni vol, ni griefing, ni arnaque</>\nNe bloque jamais une base, un dino ou une ressource.\n<o>5</>  <g>Ni triche, ni exploit</>\nTu trouves un bug ? Signale-le au staff.\n<o>6</>  <g>Zones communes</>\nGrottes, obélisques et spawns restent libres pour tous.",
+      "title2": "Longue absence",
+      "text2": "Après <o>15 jours</> sans connexion, base, dinos et personnage peuvent être supprimés.\n<bronze>Bronze</> 18 jours      <silver>Silver</> 22 jours\n<or>Or</> 28 jours            <diamant>Diamant</> 30 jours",
+      "title3": "Sanctions",
+      "text3": "Du rappel à l'ordre au bannissement, selon la gravité et la répétition.\n\nRèglement complet sur <b>aktserveur.fr</>."
+    },
+    "tab3": {
+      "buttontext": "AKT Shop",
+      "title1": "AKT Shop",
+      "text1": "Ouvre la <b>roue radiale</>, puis choisis <b>Shop</>.\n\n<b>Gagner des points</>\nTu gagnes <o>60 points toutes les 15 minutes</> de jeu. Avec un rang, tu gagnes plus et tu paies moins cher :\n<bronze>Bronze</>  70 points, −5 %\n<silver>Silver</>  80 points, −14 %\n<or>Or</>  100 points, −19 %\n<diamant>Diamant</>  130 points, −26 %\n\n<b>Boutique</>\nRessources, dinos, selles, armes, armures, kits et cosmétiques, selon ton rang.",
+      "title2": "Vente",
+      "text2": "Revends tes trophées contre des points. À l'hôtel des ventes, propose tes dinos : <o>5 annonces</> maximum, <o>7 jours</> chacune, taxe de <o>5 %</>.",
+      "title3": "Échange",
+      "text3": "Envoie des points à un autre joueur directement dans le shop, sans commande à taper.\n\nLe commerce en argent réel est interdit."
+    },
+    "tab4": {
+      "buttontext": "Battle Pass",
+      "title1": "Battle Pass",
+      "text1": "<o>100 paliers</> à débloquer pendant une saison de <g>3 mois</>.\n\n<b>Fais tes missions</>\n3 quotidiennes par jour, plus des hebdomadaires et des missions de saison.\n\n<b>Gagne de l'XP en jouant</>\nJusqu'à <o>1 400 XP par jour</>, atteints en 2 h de jeu. Il faut quand même au moins 80 % des missions pour finir le pass.",
+      "title2": "Récompenses",
+      "text2": "Points, objets, dinos, schémas, tickets de loterie et skins.\n\nRéclame-les dans <b>AKT Menu</>, depuis la roue radiale.",
+      "title3": "Gratuit ou premium",
+      "text3": "Le premium est inclus avec les rangs <bronze>Bronze</>, <silver>Silver</>, <or>Or</> et <diamant>Diamant</>."
+    },
+    "tab5": {
+      "buttontext": "Discord",
+      "title1": "Relie ton compte Discord",
+      "text1": "C'est obligatoire pour jouer sur AKT.\n\n<o>1</>  <g>Rejoins le Discord</>\nClique sur le bouton Discord en bas de ce panneau.\n\n<o>2</>  <g>Lance la liaison</>\nUtilise la commande <b>/verify</> et suis les indications.\n\n<o>3</>  <g>C'est fini</>\nTon compte ARK et ton compte Discord sont reliés.",
+      "title2": "Sans liaison",
+      "text2": "Après <o>6 h de temps de jeu</> sans compte relié, ton <o>personnage est supprimé</>.\n\nUn souci ? Ouvre un ticket sur le Discord.",
+      "title3": "Ton pseudo",
+      "text3": "Pas besoin d'avoir le même en jeu et sur Discord. Si tu changes de nom, ta liaison reste valable."
+    }
+  },
+  "links": {
+    "link1": {
+      "text": "Discord",
+      "url": "https://discord.gg/P2umRTrV3d"
+    },
+    "link2": {
+      "text": "aktserveur.fr",
+      "url": "https://aktserveur.fr"
+    },
+    "link3": {
+      "text": "Soutenir AKT",
+      "url": "https://aktserveur.fr"
+    }
+  }
+}
