@@ -30,7 +30,7 @@
     "tab3": {
       "buttontext": "AKT Shop",
       "title1": "AKT Shop",
-      "text1": "Ouvre la <b>roue radiale</>, puis choisis <b>Shop</>.\n\n<b>Gagner des points</>\nTu gagnes <o>60 points toutes les 15 minutes</> de jeu. Avec un rang, tu gagnes plus et tu paies moins cher :\n<bronze>Bronze</>  70 points, −5 %\n<silver>Silver</>  80 points, −14 %\n<or>Or</>  100 points, −19 %\n<diamant>Diamant</>  130 points, −26 %\n\n<b>Boutique</>\nRessources, dinos, selles, armes, armures, kits et cosmétiques, selon ton rang.",
+      "text1": "Ouvre la <b>roue radiale</>, puis choisis <b>Shop</>.\n\n<b>Gagner des points</>\nTu gagnes <o>60 points toutes les 15 minutes</> de jeu. Avec un rang, tu gagnes plus et tu paies moins cher :\n<bronze>Bronze</>  70 points, −5 %\n<silver>Silver</>  80 points, −14 %\n<or>Or</>  100 points, −19 %\n<diamant>Diamant</>  130 points, −26 %\n\n<b>Boutique</>\nRessources, dinos, selles, armes, armures et kits, selon ton rang.",
       "title2": "Vente",
       "text2": "Revends tes trophées contre des points. À l'hôtel des ventes, propose tes dinos : <o>5 annonces</> maximum, <o>7 jours</> chacune, taxe de <o>5 %</>.",
       "title3": "Échange",
