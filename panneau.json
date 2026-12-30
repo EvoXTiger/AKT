@@ -30,16 +30,16 @@
     "tab3": {
       "buttontext": "AKT Shop",
       "title1": "AKT Shop",
-      "text1": "Ouvre la <b>roue radiale</>, puis choisis <b>Shop</>.\n\n<b>Gagner des points</>\n\nTu gagnes <o>60 points toutes les 15 minutes</> de jeu. Avec un rang, tu gagnes plus et tu paies moins cher :\n\n- <bronze>Bronze</> : 70 points, −5 %\n- <silver>Silver</> : 80 points, −14 %\n- <or>Or</> : 100 points, −19 %\n- <diamant>Diamant</> : 130 points, −26 %\n\n<b>Boutique</>\n\nRessources, dinos, selles, armes, armures et kits, selon ton rang.",
-      "title2": "Vente",
-      "text2": "Revends tes trophées contre des points. À l'hôtel des ventes, propose tes dinos : <o>5 annonces</> maximum, <o>7 jours</> chacune, taxe de <o>5 %</>.",
+      "text1": "Ouvre la <b>roue radiale</>, puis choisis <b>Shop</>.\n\n<b>Gagner des points</>\n\nTu gagnes <o>60 points toutes les 15 minutes</> de jeu. Avec un rang, tu gagnes plus et tu paies moins cher :\n\n- <bronze>Bronze</> : 70 points, −5 %\n- <silver>Silver</> : 80 points, −14 %\n- <or>Or</> : 100 points, −19 %\n- <diamant>Diamant</> : 130 points, −26 %",
+      "title2": "Boutique",
+      "text2": "Ressources, dinos, selles, armes, armures et kits, selon ton rang.",
       "title3": "Échange",
       "text3": "Envoie des points à un autre joueur directement dans le shop, sans commande à taper.\n\nLe commerce en argent réel est interdit."
     },
     "tab4": {
       "buttontext": "Battle Pass",
       "title1": "Battle Pass",
-      "text1": "<o>100 paliers</> à débloquer pendant une saison de <g>3 mois</>.\n\n<b>Fais tes missions</>\n\n3 quotidiennes par jour, plus des hebdomadaires et des missions de saison.\n\n<b>Gagne de l'XP en jouant</>\n\nJusqu'à <o>1 400 XP par jour</>, atteints en 2 h de jeu. Il faut quand même au moins 80 % des missions pour finir le pass.",
+      "text1": "<o>100 paliers</> à débloquer pendant une saison de <g>3 mois</>.\n\n<b>Fais tes missions</>\n\n3 quotidiennes par jour, plus des hebdomadaires et des missions de saison.\n\n<b>Gagne de l'XP en jouant</>\n\nJusqu'à <o>1 400 XP par jour</>, atteints en 2 h de jeu.",
       "title2": "Récompenses",
       "text2": "À gagner :\n\n- points\n- objets\n- dinos\n- schémas\n- tickets de loterie\n- skins\n\nRéclame-les dans <b>AKT Menu</>, depuis la roue radiale.",
       "title3": "Gratuit ou premium",
@@ -47,12 +47,12 @@
     },
     "tab5": {
       "buttontext": "Discord",
-      "title1": "Relie ton compte Discord",
-      "text1": "C'est obligatoire pour jouer sur AKT.\n\n<o>1</>  <g>Rejoins le Discord</>\n\nClique sur le bouton Discord en bas de ce panneau.\n\n<o>2</>  <g>Lance la liaison</>\n\nUtilise la commande <b>/verify</> et suis les indications.\n\n<o>3</>  <g>C'est fini</>\n\nTon compte ARK et ton compte Discord sont reliés.\n\n<b>Règlement du Discord</>\n\n- Soyez cool, gentil et respectueux les uns envers les autres.\n- Gardez votre profil Discord approprié.\n- Ne pas spammer.\n- Pas d'auto-promotion ni de publicité.\n- Aucune information personnelle.\n- Pas de discours de haine ni de langage nuisible.\n- Aucun sujet politique ou religieux.\n- Pas de piratage, de contenu sexuel, NSFW ou autrement suspect.\n- Les règles sont soumises au bon sens.\n\nL'équipe de modération ne gère pas les problèmes survenus en messages privés. Dans ce cas, signalez-le au service Confiance et sécurité de Discord et bloquez l'utilisateur.",
+      "title1": "Reliez votre compte Discord",
+      "text1": "C'est <o>obligatoire</> pour jouer sur nos serveurs.\n\n<o>1.</>  <g>Rejoignez notre Discord</>\n\nCliquez sur le bouton <b>Discord</> en bas de ce panneau.\n\n\n<o>2.</>  <g>Allez dans le canal « lier compte »</>\n\nVous y trouverez le message <b>Liaison Discord / ARK</> du bot AKT.\n\n\n<o>3.</>  <g>Cliquez sur « Lier Discord / jeu »</>\n\nC'est le bouton vert. Le bot vous donne un code, par exemple : <b>/verify 123456</>\n\n\n<o>4.</>  <g>Recopiez le code dans le chat du jeu</>\n\nTapez <b>/verify</> suivi de <o>votre code</> dans le chat ARK, puis validez.\n\n\n<o>5.</>  <g>C'est fini !</>\n\nVotre compte Discord et votre compte ARK sont reliés automatiquement.\n\n\n<b>Règlement du Discord</>\n\n- Soyez cool, gentil et respectueux les uns envers les autres.\n- Gardez votre profil Discord approprié.\n- Ne pas spammer.\n- Pas d'auto-promotion ni de publicité.\n- Aucune information personnelle.\n- Pas de discours de haine ni de langage nuisible.\n- Aucun sujet politique ou religieux.\n- Pas de piratage, de contenu sexuel, NSFW ou autrement suspect.\n- Les règles sont soumises au bon sens.\n\nL'équipe de modération ne gère pas les problèmes survenus en messages privés. Dans ce cas, signalez-le au service Confiance et sécurité de Discord et bloquez l'utilisateur.",
       "title2": "Sans liaison",
-      "text2": "Après <o>6 h de temps de jeu</> sans compte relié, ton <o>personnage est supprimé</>.\n\nUn souci ? Ouvre un ticket sur le Discord.",
-      "title3": "Ton pseudo",
-      "text3": "Pas besoin d'avoir le même en jeu et sur Discord. Si tu changes de nom, ta liaison reste valable."
+      "text2": "Après <o>6 h de temps de jeu</> sans compte relié, votre <o>personnage est supprimé</>.\n\nUn souci ? Ouvrez un ticket sur notre Discord.",
+      "title3": "Votre pseudo",
+      "text3": "Pas besoin d'avoir le même en jeu et sur Discord.\n\nSi vous changez de nom, votre liaison reste valable."
     }
   },
   "links": {
